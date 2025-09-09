@@ -1,0 +1,59 @@
+body{
+    font-size: 12px;
+    text-align: center;
+    margin-top: 90px;
+    background-color: #c19898;
+    font-family: "Poppons" , "sans-serif";
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+#timer{
+    font-size: 7rem;
+    font-weight: 700;
+    text-shadow: 5px 3px #704d59;
+    color: #f3387c;
+    width: 600px;
+    text-align: center;
+    margin: 20px auto;
+}
+#butttons{
+    display: flex;
+    justify-content: center;
+}
+button{
+    background-color: rgb(197, 224, 108);
+    color: white;
+    border: none;
+    font-size: 35px;
+    font-weight: bold;
+    padding: 1.5rem 4rem;
+    margin: 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+    box-shadow: 4px 8px 12px  rgb(219, 75, 123);
+    color: rgb(8, 8, 8);
+    transition: all .2s;
+}
+button:hover{
+    background-color:  rgb(219, 75, 123);
+    box-shadow: 9px 9px 12px rgb(197, 224, 108);
+    font-size: 38px;
+}
+button[disabled]{
+    opacity: .5;
+    cursor: default;
+}
+
+@media(mwa-width: 800px){
+    #timer{
+        font-size: 3rem;
+        width: 320px;
+    }
+    button{
+        font-size: 1.5rem;
+        padding: 1rem 2rem;
+    }
+}
